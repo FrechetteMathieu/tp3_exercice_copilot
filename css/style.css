@@ -1,0 +1,20 @@
+body {
+    background-color: #f7e4b7;
+    background-image: url('../img/background.png');
+    background-repeat: no-repeat;
+}
+
+#depart {
+    margin-left: 500px;
+    margin-top: 250px;
+}
+
+#depart > img {
+    display: block;
+}
+
+#texte_css {
+    position: absolute;
+    top: 600px;
+    font-size: 3em;
+}
